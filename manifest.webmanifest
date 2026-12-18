@@ -1,0 +1,16 @@
+{
+  "name": "心跳文学部！ Doki Doki Literature Club!",
+  "short_name": "文学部",
+  "description": "Doki Doki Literature Club! — 简体中文网页版",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#ffe6f4",
+  "theme_color": "#ffbde1",
+  "icons": [
+    { "src": "game-assets/game/gui/window_icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "game-assets/game/gui/window_icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
